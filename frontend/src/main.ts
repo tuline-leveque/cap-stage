@@ -1,18 +1,10 @@
+import 'bootstrap/dist/css/bootstrap.min.css'
+import './assets/css/global.css'
 import { createApp } from 'vue'
 import { createI18n } from 'vue-i18n'
-import { createRouter, createWebHistory } from 'vue-router'
 import App from './App.vue'
-import fr from './fr.json'
-import Detail from './views/Detail.vue'
-import Offers from './views/Offers.vue'
-import Trackings from './views/Trackings.vue'
+import fr from './locales/fr.json'
+import router from './router'
 
-const router = createRouter({
-  history: createWebHistory(),
-  routes: [
-    { path: '/', component: Offers },
-    { path: '/offres/:id', component: Detail },
-    { path: '/suivis', component: Trackings },
-  ],
-})
-createApp(App).use(router).use(createI18n({ legacy: false, locale: 'fr', messages: { fr } })).mount('#app')
+const i18n = createI18n({ legacy: false, locale: 'fr', fallbackLocale: 'fr', messages: { fr } })
+createApp(App).use(router).use(i18n).mount('#app')

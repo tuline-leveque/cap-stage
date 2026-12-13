@@ -1,0 +1,2 @@
+.description { white-space: pre-line; }
+@media (min-width: 992px) { .application { position: sticky; top: 1rem; } }
