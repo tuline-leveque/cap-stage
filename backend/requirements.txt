@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+apscheduler<4
+pytest
+httpx

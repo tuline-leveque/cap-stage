@@ -1,0 +1,1171 @@
+{
+ "resultats": [
+  {
+   "id": "F000",
+   "urlOrigine": "https://example.org/offres/F000",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant marketing digital à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": null,
+   "dateCreation": "2026-12-12",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F001",
+   "urlOrigine": "https://example.org/offres/F001",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : développeur front-end à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-12-11",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F002",
+   "urlOrigine": "https://example.org/offres/F002",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : chargé de data logistique à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-12-10",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F003",
+   "urlOrigine": "https://example.org/offres/F003",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : assistant communication à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-09",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F004",
+   "urlOrigine": "https://example.org/offres/F004",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : designer ui à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1500,
+    "max": 1600
+   },
+   "dateCreation": "2026-12-08",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F005",
+   "urlOrigine": "https://example.org/offres/F005",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : analyste data marketing à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-12-07",
+   "dateLimite": "2026-12-10"
+  },
+  {
+   "id": "F006",
+   "urlOrigine": "https://example.org/offres/F006",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : assistant commercial à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-06",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F007",
+   "urlOrigine": "https://example.org/offres/F007",
+   "intitule": "Assistant marketing digital",
+   "entreprise": null,
+   "description": "Offre factice : assistant marketing digital à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-12-05",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F008",
+   "urlOrigine": "https://example.org/offres/F008",
+   "intitule": null,
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : développeur front-end à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-12-04",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F009",
+   "urlOrigine": "https://example.org/offres/F009",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : chargé de data logistique à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-03",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F010",
+   "urlOrigine": "https://example.org/offres/F010",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant communication à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-12-02",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F011",
+   "urlOrigine": "https://example.org/offres/F011",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : designer ui à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": null,
+   "dateCreation": "2026-12-01",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F012",
+   "urlOrigine": "https://example.org/offres/F012",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : analyste data marketing à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-30",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F013",
+   "urlOrigine": "https://example.org/offres/F013",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : assistant commercial à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-11-29",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F014",
+   "urlOrigine": "https://example.org/offres/F014",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : assistant marketing digital à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1500,
+    "max": 1600
+   },
+   "dateCreation": "2026-11-28",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F015",
+   "urlOrigine": "https://example.org/offres/F015",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : développeur front-end à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-27",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F016",
+   "urlOrigine": "https://example.org/offres/F016",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : chargé de data logistique à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-11-26",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F017",
+   "urlOrigine": "https://example.org/offres/F017",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : assistant communication à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-11-25",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F018",
+   "urlOrigine": "https://example.org/offres/F018",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : designer ui à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-24",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F019",
+   "urlOrigine": "https://example.org/offres/F019",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : analyste data marketing à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1500,
+    "max": 1600
+   },
+   "dateCreation": "2026-11-23",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F020",
+   "urlOrigine": "https://example.org/offres/F020",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant commercial à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-11-22",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F021",
+   "urlOrigine": "https://example.org/offres/F021",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : assistant marketing digital à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-21",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F022",
+   "urlOrigine": "https://example.org/offres/F022",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : développeur front-end à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": null,
+   "dateCreation": "2026-11-20",
+   "dateLimite": "2026-12-10"
+  },
+  {
+   "id": "F023",
+   "urlOrigine": "https://example.org/offres/F023",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : chargé de data logistique à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-11-19",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F024",
+   "urlOrigine": "https://example.org/offres/F024",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : assistant communication à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-18",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F025",
+   "urlOrigine": "https://example.org/offres/F025",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : designer ui à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-11-17",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F026",
+   "urlOrigine": "https://example.org/offres/F026",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : analyste data marketing à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-11-16",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F027",
+   "urlOrigine": "https://example.org/offres/F027",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : assistant commercial à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-15",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F028",
+   "urlOrigine": "https://example.org/offres/F028",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : assistant marketing digital à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-11-14",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F029",
+   "urlOrigine": "https://example.org/offres/F029",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : développeur front-end à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1500,
+    "max": 1600
+   },
+   "dateCreation": "2026-11-13",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F030",
+   "urlOrigine": "https://example.org/offres/F030",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : chargé de data logistique à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-12",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F031",
+   "urlOrigine": "https://example.org/offres/F031",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : assistant communication à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-12-11",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F032",
+   "urlOrigine": "https://example.org/offres/F032",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : designer ui à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-12-10",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F033",
+   "urlOrigine": "https://example.org/offres/F033",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : analyste data marketing à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": null,
+   "dateCreation": "2026-12-09",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F034",
+   "urlOrigine": "https://example.org/offres/F034",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : assistant commercial à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1500,
+    "max": 1600
+   },
+   "dateCreation": "2026-12-08",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F035",
+   "urlOrigine": "https://example.org/offres/F035",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant marketing digital à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-12-07",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F036",
+   "urlOrigine": "https://example.org/offres/F036",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : développeur front-end à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-06",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F037",
+   "urlOrigine": "https://example.org/offres/F037",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : chargé de data logistique à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-12-05",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F038",
+   "urlOrigine": "https://example.org/offres/F038",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : assistant communication à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-12-04",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F039",
+   "urlOrigine": "https://example.org/offres/F039",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : designer ui à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-12-03",
+   "dateLimite": "2026-12-10"
+  },
+  {
+   "id": "F040",
+   "urlOrigine": "https://example.org/offres/F040",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : analyste data marketing à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1100,
+    "max": 1200
+   },
+   "dateCreation": "2026-12-02",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F041",
+   "urlOrigine": "https://example.org/offres/F041",
+   "intitule": "Assistant commercial",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : assistant commercial à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-12-01",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F042",
+   "urlOrigine": "https://example.org/offres/F042",
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : assistant marketing digital à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-30",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F043",
+   "urlOrigine": "https://example.org/offres/F043",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : développeur front-end à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1400,
+    "max": 1500
+   },
+   "dateCreation": "2026-11-29",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F044",
+   "urlOrigine": "https://example.org/offres/F044",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Factice SA"
+   },
+   "description": "Offre factice : chargé de data logistique à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": null,
+   "dateCreation": "2026-11-28",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F045",
+   "urlOrigine": "https://example.org/offres/F045",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant communication à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": {
+    "min": 660,
+    "max": 760
+   },
+   "dateCreation": "2026-11-27",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F046",
+   "urlOrigine": "https://example.org/offres/F046",
+   "intitule": "Designer UI",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : designer ui à Strasbourg.",
+   "lieuTravail": {
+    "commune": "Strasbourg",
+    "codePostal": "67000",
+    "latitude": 48.573,
+    "longitude": 7.752
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": {
+    "min": 1200,
+    "max": 1300
+   },
+   "dateCreation": "2026-11-26",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "F047",
+   "urlOrigine": "https://example.org/offres/F047",
+   "intitule": "Analyste data marketing",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : analyste data marketing à Lyon.",
+   "lieuTravail": {
+    "commune": "Lyon",
+    "codePostal": "69001",
+    "latitude": 45.764,
+    "longitude": 4.836
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": {
+    "min": 1300,
+    "max": 1400
+   },
+   "dateCreation": "2026-11-25",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "D1",
+   "urlOrigine": "https://example.org/offres/F001",
+   "intitule": "Développeur front-end",
+   "entreprise": {
+    "nom": "Société Exemple"
+   },
+   "description": "Offre factice : développeur front-end à Toul.",
+   "lieuTravail": {
+    "commune": "Toul",
+    "codePostal": "54200",
+    "latitude": 48.675,
+    "longitude": 5.892
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 24,
+   "salaire": null,
+   "dateCreation": "2026-12-11",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "D2",
+   "urlOrigine": "https://example.org/offres/F002",
+   "intitule": "Chargé de data logistique",
+   "entreprise": {
+    "nom": "Entreprise Test"
+   },
+   "description": "Offre factice : chargé de data logistique à Metz.",
+   "lieuTravail": {
+    "commune": "Metz",
+    "codePostal": "57000",
+    "latitude": 49.119,
+    "longitude": 6.176
+   },
+   "typeContrat": "alternance",
+   "dureeMois": 12,
+   "salaire": null,
+   "dateCreation": "2026-12-10",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "D3",
+   "urlOrigine": "https://example.org/offres/F003",
+   "intitule": "Assistant communication",
+   "entreprise": {
+    "nom": "Lorraine Démo"
+   },
+   "description": "Offre factice : assistant communication à Épinal.",
+   "lieuTravail": {
+    "commune": "Épinal",
+    "codePostal": "88000",
+    "latitude": 48.173,
+    "longitude": 6.449
+   },
+   "typeContrat": "stage",
+   "dureeMois": 6,
+   "salaire": null,
+   "dateCreation": "2026-12-09",
+   "dateLimite": "2027-03-12"
+  },
+  {
+   "id": "R1",
+   "urlOrigine": null,
+   "intitule": "Assistant marketing digital",
+   "entreprise": {
+    "nom": "Acme"
+   },
+   "description": "Offre factice : assistant marketing digital à Nancy.",
+   "lieuTravail": {
+    "commune": "Nancy",
+    "codePostal": "54000",
+    "latitude": 48.692,
+    "longitude": 6.184
+   },
+   "typeContrat": "stage",
+   "dureeMois": 2,
+   "salaire": null,
+   "dateCreation": "2026-12-12",
+   "dateLimite": "2027-03-12"
+  }
+ ]
+}
