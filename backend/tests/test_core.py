@@ -1,10 +1,16 @@
 import pytest
-from sqlalchemy import create_engine, select
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.db import Base, Offer
-from app.ingestion import FakeDataAdapter, run_ingestion
-from app.search import Criteria, LikeSearch
+from app.adapters.fake_data_adapter import FakeDataAdapter
+from app.database import make_engine, run_sql
+from app.dependencies import ingestion_service, offer_service
+from app.entities.offer import Offer
+from app.search.offer_search import Criteria
+
+
+def run_ingestion(db: Session, adapter: FakeDataAdapter):
+    return ingestion_service(db).run(adapter)
 
 
 def raw(i: str, **extra: object) -> dict:
@@ -27,14 +33,14 @@ class Broken(FakeDataAdapter):
 
 @pytest.fixture
 def db(tmp_path):
-    engine = create_engine(f"sqlite:///{tmp_path}/t.db")
-    Base.metadata.create_all(engine)
+    engine = make_engine(f"sqlite:///{tmp_path}/t.db")
+    run_sql(engine, "schema.sql")
     with Session(engine, expire_on_commit=False) as session:
         yield session
 
 
 def total(db: Session, **criteria: object) -> int:
-    return LikeSearch(db).search(Criteria(**criteria))["total"]
+    return offer_service(db).search(Criteria(**criteria))["total"]
 
 
 def test_expired_duplicate_incomplete_rejected(db):
